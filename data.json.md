@@ -1,6 +1,6 @@
 Explication du fichier data.json et le contenu des différentes sections : 
 
-`
+```
 {
   "scenes": [
     {
@@ -146,4 +146,4 @@ Explication du fichier data.json et le contenu des différentes sections :
     }
   ]
 }
-`
+```

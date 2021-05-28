@@ -1,4 +1,4 @@
-## Audio
+## Audio
 
 Les fichiers audio sont stockés dans `/src/public/audio/` et en format Mp3. Pour pouvoir ensuite les utiliser avec l'AudioHandler dans le code en faisant des actions etc., il faut l'ajouter dans `data.json`
 

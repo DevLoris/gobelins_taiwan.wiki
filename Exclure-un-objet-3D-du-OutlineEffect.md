@@ -1,0 +1,1 @@
+Il faut rajouter un outlineIgnore = true aux userData de l'objet 3D.
